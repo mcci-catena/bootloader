@@ -22,7 +22,7 @@
 ##############################################################################
 
 TARGET_FAMILY := stm32l0
-MCCIBOOTLOADER_IMAGE_FLAGS=--app-version 1.0.0
+MCCIBOOTLOADER_IMAGE_FLAGS=--app-version 1.0.1
 
 include mk/setup.mk
 
